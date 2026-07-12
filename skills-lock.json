@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "jupyter-notebook": {
+      "source": "microsoft/ai-agents-for-beginners",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/jupyter-notebook/SKILL.md",
+      "computedHash": "aec85b4976af33923f957db1667207dfe8418592ddd91bbe4da24bbdc3058d8c"
+    },
+    "scikit-learn-best-practices": {
+      "source": "mindrally/skills",
+      "sourceType": "github",
+      "skillPath": "scikit-learn-best-practices/SKILL.md",
+      "computedHash": "c4e88968f3c740c26e98c1b876736797034a592b9210ab52add994a369b7ef24"
+    }
+  }
+}
