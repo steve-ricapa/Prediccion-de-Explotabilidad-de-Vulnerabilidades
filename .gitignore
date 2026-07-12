@@ -21,4 +21,7 @@ outputs/
 *.pkl
 *.joblib
 
+# Archivos generados
+notebook_completo.md
+
 .agents

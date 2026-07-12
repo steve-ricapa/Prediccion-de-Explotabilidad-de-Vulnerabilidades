@@ -4,6 +4,7 @@ scikit-learn
 matplotlib
 seaborn
 xgboost
+imbalanced-learn
 kagglehub
 jupyter
 notebook
